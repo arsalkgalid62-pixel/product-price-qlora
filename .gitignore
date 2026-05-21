@@ -1,0 +1,30 @@
+# Environment and secrets
+.env
+.env.local
+
+# Model outputs (train locally)
+outputs/
+checkpoints/
+*.safetensors
+*.bin
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# IDE and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs and caches
+*.log
+.pytest_cache/
+.gradio/
+wandb/
