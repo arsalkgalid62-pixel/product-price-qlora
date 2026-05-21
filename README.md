@@ -434,6 +434,7 @@ More detail: [docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md).
 | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | Modules and data flow |
 | [docs/TRAINING.md](docs/TRAINING.md) | QLoRA training deep dive |
 | [docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md) | Common errors and fixes |
+| [docs/GITHUB_SETUP.md](docs/GITHUB_SETUP.md) | Create repo and push to GitHub |
 
 ---
 
